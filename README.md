@@ -18,19 +18,9 @@ My work code sits in a private GitLab. What you see here are my own and universi
 
 <img src="assets/pl-pseudonymization.svg" width="400" align="right" alt="Personal data replaced with labels">
 
-My engineering thesis. The service hides personal data in Polish text before the text goes to an external language model, then puts the data back into the answer. It can also inflect the restored names, because Polish grammar needs that.
+My engineering thesis. The service hides personal data in Polish text before the text goes to an external language model, then puts the data back into the answer. On the main test set it found 1,510 of 1,512 pieces of personal data. It can also inflect the restored names, because Polish grammar needs that.
 
 Python, FastAPI, HerBERT, Docker
-
-<br clear="right">
-
-### [document-confidentiality-classifier](https://github.com/FranciszekKalembkiewicz/document-confidentiality-classifier)
-
-<img src="assets/document-confidentiality-classifier.svg" width="400" align="right" alt="Documents sorted into four confidentiality levels">
-
-A student team project with Volvo Group, which I led. It reads a document, assigns one of four confidentiality levels and flags personal data. A classifier decides first and a local language model takes a second look when the classifier isn't sure.
-
-Python, FastAPI, scikit-learn, Presidio, Ollama
 
 <br clear="right">
 
@@ -41,6 +31,16 @@ Python, FastAPI, scikit-learn, Presidio, Ollama
 An agent that learns to fight on a live Minecraft server. I wrote the server plugin, the training environment and the link between them, then trained separate policies for melee and ranged fights.
 
 Python, Java, Stable-Baselines3, Gymnasium
+
+<br clear="right">
+
+### [document-confidentiality-classifier](https://github.com/FranciszekKalembkiewicz/document-confidentiality-classifier)
+
+<img src="assets/document-confidentiality-classifier.svg" width="400" align="right" alt="Documents sorted into four confidentiality levels">
+
+A student team project with Volvo Group, which I led. It reads a document, assigns one of four confidentiality levels and flags personal data. A classifier decides first and a local language model takes a second look when the classifier isn't sure.
+
+Python, FastAPI, scikit-learn, Presidio, Ollama
 
 <br clear="right">
 
